@@ -9,6 +9,16 @@ export const Container = styled.View`
 `
 
 export const ScheduleTop = styled.View`
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+`
+
+export const ScheduleTopContent = styled.View`
+    display: flex;
+    gap: 12px;
 `
 
 export const ScheduleTopAvatar = styled.View`

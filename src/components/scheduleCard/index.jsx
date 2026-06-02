@@ -1,22 +1,28 @@
-import { Container, ScheduleBottom, ScheduleBottomContainer, ScheduleBottomIcon, ScheduleBottomTitle, ScheduleTop, ScheduleTopAvatar, ScheduleTopDescription, ScheduleTopIcon, ScheduleTopLabel, ScheduleTopTitle } from "./style"
+import { Container, ScheduleBottom, ScheduleBottomContainer, ScheduleBottomIcon, ScheduleBottomTitle, ScheduleTop, ScheduleTopAvatar, ScheduleTopContent, ScheduleTopDescription, ScheduleTopIcon, ScheduleTopLabel, ScheduleTopTitle } from "./style"
 
 export const ScheduleCard = () => {
     return (
         <Container>
-            <ScheduleTop>
-                <ScheduleTopAvatar />
+           <ScheduleTop>
+            <ScheduleTopContent>
+                <ScheduleTopAvatar source={require("../../assets/image/Avatar.png")}/>
                 <ScheduleTopTitle>
-                    <ScheduleTopLabel>Dr. Imran Sayahir</ScheduleTopLabel>
+                    <ScheduleTopLabel>Dr. Irman Syahir</ScheduleTopLabel>
                     <ScheduleTopDescription>General Doctor</ScheduleTopDescription>
                 </ScheduleTopTitle>
-                <ScheduleTopIcon />
-            </ScheduleTop>
-            <ScheduleBottom>
-                <ScheduleBottomContainer>
-                    <ScheduleBottomIcon />
-                    <ScheduleBottomTitle></ScheduleBottomTitle>
-                </ScheduleBottomContainer>
-            </ScheduleBottom>
+            </ScheduleTopContent>
+            <ScheduleTopIcon source={require=("../../assets/image")}/>
+           </ScheduleTop>
+           <ScheduleBottom>
+            <ScheduleBottomContainer>
+                <ScheduleBottomIcon source={require=("../../assets/image/calendar-2.png")}/>
+                <ScheduleBottomTitle>Sunday, 12 June</ScheduleBottomTitle>
+            </ScheduleBottomContainer>
+            <ScheduleBottomContainer>
+                <ScheduleBottomIcon source={require=("../../assets/image/clock.png")}/>
+                <ScheduleBottomTitle>11:00 - 12:00 AM</ScheduleBottomTitle>
+            </ScheduleBottomContainer>
+           </ScheduleBottom>
         </Container>
     )
 }
