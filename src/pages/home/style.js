@@ -4,8 +4,9 @@ export const Container = styled.View`
     flex: 1;
     border: 1px solid red;
     display: flex;
+    flex-direction: column;
     padding: 64px 24px;
-    background-color: "#FFFFFF";
+    background-color: #FFFFFF;
 `
 
 export const Greetings = styled.View`
